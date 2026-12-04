@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="صَبْوة - مكتبة رقمية عربية مجانية">
+  <title>صَبْوة | المكتبة الرقمية</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#"><span class="brand-mark">ص</span><span>صَبْوة</span></a>
+    <nav><a href="#library">المكتبة</a><a href="#about">عن المكتبة</a></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <p class="eyebrow">مساحة للمعرفة والاكتشاف</p>
+      <h1>المعرفة تبدأ من <span>صَبْوة</span></h1>
+      <p>مكتبة رقمية عربية تجمع القرّاء والكتب في مكان واحد.</p>
+      <a class="primary-btn" href="#library">تصفّح المكتبة</a>
+    </section>
+    <section id="library" class="library-section">
+      <div class="section-heading">
+        <div><p class="eyebrow">اكتشف عالماً من الكتب</p><h2>رفوف المكتبة</h2></div>
+        <span id="book-count" class="count">٣ كتب تجريبية</span>
+      </div>
+      <label class="search-wrap"><span>⌕</span><input id="search" type="search" placeholder="ابحث عن كتاب أو مؤلف..." aria-label="ابحث عن كتاب أو مؤلف"></label>
+      <div class="filters" id="filters">
+        <button class="filter active" data-category="الكل">الكل</button>
+        <button class="filter" data-category="أدب">أدب</button>
+        <button class="filter" data-category="تاريخ">تاريخ</button>
+        <button class="filter" data-category="ثقافة">ثقافة</button>
+      </div>
+      <div id="books" class="books-grid"></div>
+      <p id="empty" class="empty" hidden>لا توجد نتائج مطابقة. جرّب كلمة أخرى.</p>
+    </section>
+    <section id="about" class="about">
+      <h2>عن صَبْوة</h2>
+      <p>صَبْوة مشروع مكتبة رقمية عربية يهدف إلى تسهيل الوصول إلى المعرفة والقراءة. هذه نسخة أولية تجريبية، وسيتم تطويرها لاحقاً لإضافة الكتب والملفات وإدارتها.</p>
+    </section>
+  </main>
+  <footer>© <span id="year"></span> صَبْوة — المعرفة تبدأ من صَبْوة</footer>
+  <script src="app.js"></script>
+</body>
+</html>
